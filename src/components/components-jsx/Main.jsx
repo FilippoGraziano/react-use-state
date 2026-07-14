@@ -5,7 +5,7 @@ import "../components-css/Main.css"
 const Main = props => {
 
     return (
-        <main>
+        <main className="container">
             {props.languages.map(element => (
 
                 <Card
