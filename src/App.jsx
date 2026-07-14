@@ -1,6 +1,6 @@
 import Header from './components/components-jsx/Header'
 import Main from './components/components-jsx/Main'
-import languages from './components/languages'
+import {languages} from './components/data'
 import './App.css'
 
 const App = () => {
