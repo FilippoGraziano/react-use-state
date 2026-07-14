@@ -1,6 +1,6 @@
 import Header from './components/components-jsx/Header'
 import Main from './components/components-jsx/Main'
-import {languages} from './components/data'
+import {buttons, languages} from './components/data'
 import './App.css'
 
 const App = () => {
@@ -8,7 +8,7 @@ const App = () => {
 
     <>
       <Header />
-      <Main languages= {languages} />
+      <Main languages= {languages} buttons= {buttons} />
     </>
 
   );

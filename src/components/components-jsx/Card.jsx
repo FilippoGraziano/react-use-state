@@ -1,24 +1,16 @@
 import "../components-css/Card.css"
-import { useState } from "react"
 
 const Card = props => {
 
-    const [state, setState] = useState(false)
+    const cardClasses = `card${props.state ? ` active` : ``}`
 
     return (
+        <div key={props.id} className={cardClasses}>
 
-        <div className="card">
-            <button onClick={() => setState(state => !state)}>{props.title}</button>
+            <h2>{props.title}</h2>
+            <p>{props.description}</p>
 
-            {state ?
-                <div className="description-container">
-                    <h2>{props.title}</h2>
-                    <p>{props.description}</p>
-                </div>
-                : undefined
-            }
         </div>
-
     )
 }
 

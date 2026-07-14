@@ -1,0 +1,20 @@
+
+button {
+    border: none;
+    padding: 10px 15px;
+    background-color: #0D6EFD;
+    color: white;
+    margin: 30px 0;
+    margin-right: 15px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:last-child {
+    margin: 0;
+}
+
+button:focus {
+    color: black;
+    background-color: #FFC107;
+}
