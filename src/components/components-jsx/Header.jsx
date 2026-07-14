@@ -5,7 +5,11 @@ const Header = () => {
     return (
         <header>
 
-            <h1>Learn Web development</h1>
+            <div className="container">
+
+                <h1>Learn Web development</h1>
+                
+            </div>
 
         </header>
     )

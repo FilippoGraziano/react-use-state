@@ -2,3 +2,7 @@ header {
     background-color: #F8F9FA;
     padding: 10px 5px;
 }
+
+header .container {
+    max-width: 820px;
+}
